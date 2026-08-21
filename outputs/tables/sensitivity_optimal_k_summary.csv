@@ -1,0 +1,8 @@
+scenario,direction,optimal_n_hubs,total_annual_cost_bdt
+baseline,base,1,600626.4380443317
+demand_volume,minus20pct,1,595701.1504354654
+demand_volume,plus20pct,1,605551.7256531981
+hub_rent,minus20pct,1,564626.4380443317
+hub_rent,plus20pct,1,636626.4380443317
+transportation_cost_per_km,minus20pct,1,595701.1504354654
+transportation_cost_per_km,plus20pct,1,605551.7256531981

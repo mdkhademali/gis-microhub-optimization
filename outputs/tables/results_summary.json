@@ -1,0 +1,23 @@
+{
+  "top_suitability_candidate": "C_09",
+  "top_suitability_score": 0.8107062819330492,
+  "economically_optimal_n_hubs": 1,
+  "economically_optimal_candidate_ids": "C_16",
+  "economically_optimal_annual_cost_bdt": 600626.4380443317,
+  "distance_reduction_vs_baseline_pct": 39.292324366953785,
+  "cost_reduction_vs_baseline_pct": 2.7860224635476554,
+  "suitability_weights": {
+    "demand_density": 0.3,
+    "road_accessibility": 0.25,
+    "demand_proximity": 0.2,
+    "commercial_activity": 0.15,
+    "landuse_suitability": 0.1
+  },
+  "cost_assumptions": {
+    "cost_per_km_per_unit_bdt": 8.0,
+    "operating_days_per_year": 330,
+    "hub_daily_operating_cost_bdt": 1200.0,
+    "hub_annual_rent_bdt": 180000.0,
+    "service_threshold_km": 2.5
+  }
+}

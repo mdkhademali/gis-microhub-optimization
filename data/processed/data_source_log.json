@@ -1,0 +1,14 @@
+{
+  "boundary": {
+    "source": "synthetic_fallback",
+    "note": "Rectangular approximation centred on the real town centroid (24.4206N, 88.9885E), sized to the municipality's approximate 15.85 sq km extent. Used because live OSM geocoding was unreachable."
+  },
+  "road_network": {
+    "source": "synthetic_fallback",
+    "note": "Reproducible grid(core, 7x6) + ring-road(16 nodes) + radial-arterial network generated with numpy seed=42. Approximates a typical small Bangladeshi district-town street layout (dense core + bypass ring + radial connectors). Used because live OSM road data was unreachable."
+  },
+  "pois": {
+    "source": "synthetic_fallback",
+    "note": "40 points drawn from a centre-weighted exponential radial distribution (numpy seed=43), approximating typical commercial clustering around a district-town core bazaar."
+  }
+}
